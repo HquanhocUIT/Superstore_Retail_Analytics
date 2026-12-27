@@ -1,0 +1,18 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.mdx text eol=lf
+*.csv text eol=lf
+# Preserve raw source bytes and their SHA-256 across platforms.
+/dataset/raw/** -text -eol
+*.docx binary
+*.pdf binary
+*.pbix binary
+*.xlsx binary
+*.bak binary
+*.abf binary
+# Preserve the original manual N7 validation export, including its CRLF and final empty line.
+evidence/power_bi/N7_02C_Time_Business_Question_Validation.csv -text whitespace=cr-at-eol,-blank-at-eof

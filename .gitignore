@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+config/local.json
+.vs/
+*.suo
+*.user
+bin/
+obj/
+*.log
+~$*
+# Machine-local files consolidated under the repository root.
+/deliverables/
+/.tools/
+/.tmp/
+.pytest_cache/
+
+# Independent local automation repository.
+/superstore-loss-alerts/
